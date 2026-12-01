@@ -55,7 +55,7 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 **Fase 1 — Acessar o notebook:**
 
-1. Acesse o arquivo `pedrogustavofrancamoreira_rm568262_pbl_fase5.ipynb` na pasta `src/` deste repositório
+1. Acesse o arquivo `crop_yield_analysis.ipynb` na raiz deste repositório
 2. Clique em **"Open in Colab"** ou acesse o Google Colab em https://colab.research.google.com e faça o upload do notebook
 
 **Fase 2 — Carregar o dataset:**
